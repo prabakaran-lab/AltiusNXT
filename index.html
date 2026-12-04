@@ -8,6 +8,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- HubSpot tracking: pageviews and UTM attribution on every route (this is a single-page app, so one tag here covers all of them). Portal/Hub ID 22442713, not a secret. -->
     <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/22442713.js"></script>
+    <!-- Google tag (gtag.js): Google Analytics 4. One tag here covers every page. Page changes inside the app are
+         counted by GA4's "Enhanced measurement" setting, so don't add page_view calls in the code. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-12NL9J064Z"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-12NL9J064Z');
+    </script>
     <!-- Title, description, keywords, canonical, Open Graph, Twitter card and JSON-LD (including Organization) are no
          longer hardcoded here — they're written per-route into each page's own dist/<route>/index.html by
          scripts/prerender.mjs at build time (source of truth: each page's own <PageSeo>/<OrganizationSeo>), so a
